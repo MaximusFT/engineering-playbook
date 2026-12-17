@@ -61,10 +61,18 @@ Leave merging and project upgrades to the owner.
 
 Choose modules by responsibility. TypeScript alone does not imply React. In a monorepo, map each module to specific paths. See [two project examples](examples/projects.md).
 
+## Keep the standard and projects in sync
+
+1. [Compare](workflows/compare.md) existing practice with the playbook. Keep stronger local requirements and look for gaps that affect real work.
+2. [Contribute](workflows/contribute.md) a reusable lesson with a fictional example and a cheap check. Keep application commands, review gates, and policy in the application or its workspace.
+3. After review, [adopt](workflows/adopt.md) or [update](workflows/update.md) one representative project at a pinned SHA. Review old, new, and local rules separately before expanding to other repositories. Existing pins stay valid; there is no automatic update.
+
 ## Repository guide
 
 - [AGENTS.md](AGENTS.md) governs changes to the playbook itself. Applications use the [project snippet](templates/project.md).
 - [Adoption](workflows/adopt.md) and [updates](workflows/update.md) are occasional tasks. During normal development, read the local copy.
+- [Task context](workflows/task-context.md) explains how to read tickets, linked decisions, and designs through approved MCP connectors and verify UI against the design system and rendered result.
+- [Delivery](workflows/delivery.md) covers short draft PRs, CI, automated first-pass review, authorized task updates, and handoff. [Code review](workflows/review.md) explains how to check the current diff and write evidence-based feedback without noise. Use these workflows when useful, not as a required pipeline for every change.
 - [Contributions](workflows/contribute.md) and the [shared PR/MR template](.github/pull_request_template.md) help separate reusable lessons from project decisions. On GitLab, use the same text in the merge request description.
 - The optional [bundle tool](tools/bundle.py) uses Python 3.9+ and the standard library. Markdown alone is enough for manual adoption.
 - The [changelog](CHANGELOG.md) explains the impact of releases on existing projects.

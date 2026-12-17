@@ -14,6 +14,12 @@
 - Decide which form fields should survive a change of object. If all state belongs to one object, consider using its identifier as a component key. Preserve edits during ordinary data refreshes.
 - Guard both reads and late write completions. Before canceling a load or applying a response, check that the operation still belongs to the current context. Use a request generation when a key can recur.
 
+### Verify the user flow
+
+- Where applicable, distinguish loading, empty, error, and denied states from successful data. Verify recovery or retry and use the project's shared controls and design tokens rather than creating variants of established UI.
+- For design work, inspect the approved frame and the matching component and token in the project's design-system guide or Storybook. Use approved design or UI library connectors when available. Compare the rendered result at relevant viewport sizes and states, including typography, spacing, alignment, and interaction. State what could not be verified instead of guessing exact values from a screenshot.
+- Test pure transformations separately. In component tests, observe what the user sees or can do; cover whether special handling applies without repeating every transformation case. For changes that depend on layout, browser behavior, or multiple screens, use the project's browser check in an isolated test environment. Report when browser verification was not run.
+
 ### Quick check
 
 For lists, check stable keys, the empty state, and keyboard access. For a switch from A to B, delay A, open B, and return A last. While B loads, old data must never appear to belong to B. Once B responds, its data should be visible and loading should finish. Control the response order in the test instead of sleeping for a fixed time.

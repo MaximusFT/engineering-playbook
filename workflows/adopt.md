@@ -2,10 +2,12 @@
 
 1. Find the application root. Check Git status, local instructions, manifests, and entry points. For a new project, use the task description. If the stack is unknown, start with core alone. Preserve other people's changes.
 2. Locate the requested revision. In a local clone, run `git status -sb` and `git rev-parse HEAD` at the playbook root. Use a clean copy at the selected SHA. When reading through GitHub, use the same SHA for every file. Keep access tokens out of recorded URLs.
-3. Choose modules from the README table. Check local decisions for conflicts. For example, an existing data library may already handle cancellation. Avoid adding infrastructure solely to match the playbook.
+3. Choose modules from the README table using the actual responsibilities of the affected paths. Read applicable workspace rules as well as repository and nested rules. Where the project already achieves the same result, keep its approach. For example, an existing data library may already handle cancellation. Keep stronger requirements and documented exceptions local; avoid adding infrastructure solely to match the playbook.
 4. Create `docs/engineering/baseline.md` in the application. If the project already uses the playbook, follow the [update workflow](update.md). If an unrelated file occupies the path, choose an unused path and adjust the link. Assembly options appear below.
-5. Add the [project snippet](../templates/project.md) to the root AGENTS.md or the project's established instruction file. Keep local content. Fill in every placeholder in English, use a relative link, and avoid duplicate sections. Check relevant nested instructions in monorepos. Keep the playbook's own AGENTS.md upstream.
-6. Verify links, commands, language, and the diff. Explain how the rules apply to one typical task. Keep adoption focused on instructions. Leave application code, dependencies, workflows, and permissions unchanged. Follow the project's required checks and publication rules.
+5. Add the [project snippet](../templates/project.md) to the project's established instruction file. Keep local content. Fill in every applicable placeholder in English, omit unused optional lines, use a relative baseline link, and avoid duplicate sections. Keep commands, approved connector and reviewer choices, project decisions, and exceptions in local instructions, not in the generated baseline. Keep the playbook's own AGENTS.md upstream.
+6. Verify links, commands, language, and the diff. Confirm that the recorded source SHA and module names reproduce the local baseline. Explain how the rules apply to one typical task and which existing checks stay in force. Keep adoption focused on instructions. Leave application code, dependencies, workflows, and permissions unchanged. Follow the project's required checks and publication rules.
+
+For a workspace with separate repositories, start with one representative project. Preserve shared workspace instructions and give each adopting repository its own pin and applicable modules. Review the pilot before expanding; neither the workspace nor another project updates automatically.
 
 ## Assemble with Python
 

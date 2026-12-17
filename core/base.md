@@ -11,8 +11,10 @@
 ### Before changing code
 
 - Define the expected behavior and one observable success criterion. For a bug, identify the input and expected output. For a wording change, a diff review may suffice.
-- Check the working tree and local instructions. Find a similar feature, its callers, and its tests. Preserve other people's work.
+- For tracked work, read the current task, acceptance criteria, discussion, and relevant linked work and specs at their source. Use approved connectors such as MCP when available; report missing evidence rather than inferring it from a title or summary.
+- Check the working tree and applicable workspace and repository instructions. Find the code that owns the behavior, its callers, and its tests. Verify remembered facts against current sources. Preserve other people's work.
 - Choose the smallest solution that meets the goal. Confirm changes to public contracts, permissions, paid operations, irreversible data changes, and external publication if the owner has yet to authorize them.
+- Scale planning to risk. A small, clear change needs a goal and a check, not a separate spec. For ambiguous or cross-repository work, establish the agreed behavior, affected boundaries, and verification plan before editing. If a material decision is blocked, continue independent work and name the decision you need.
 
 ### Organize the code
 
@@ -23,9 +25,22 @@
 - For asynchronous operations, decide when a result becomes stale, who stops the work, and what happens on retry. Leave a clear state on failure. Avoid empty error handlers.
 - Use comments to explain a constraint, a surprising decision, or when to remove a workaround. Remove comments that repeat the code. Justify new dependencies and follow the project's dependency policy.
 
+### Preserve existing contracts
+
+- When changing a parser, validator, cache, migration, or other boundary for existing data, trace the producer or stored representation through the boundary to its real consumers. Inspect callers and representative fixtures; declared types alone may miss accepted runtime variants.
+- Exercise those variants through the changed boundary and the real consumer. Assert the same observable result or fallback for unaffected inputs. If one record can invalidate a batch or snapshot, check that case explicitly. Stub external dependencies when needed, not the boundary or consumer being verified.
+- For behavior that applies only to certain inputs or flows, decide eligibility before applying the special transformation. Keep the helper's contract narrow and preserve the original behavior for other inputs.
+- Treat intentional narrowing as a contract change: agree on the new behavior and any migration or rollout before applying it. A genuinely new contract with no existing data or consumers needs validation tests, not a legacy-compatibility matrix.
+
 ### Verify with a reasonable budget
 
-- Reproduce a bug and add a focused regression check when practical. For new logic, check the main path and a meaningful failure. Run the project's required checks.
-- If a check fails unexpectedly, repeat the affected check on the same revision. Report instability even if the retry passes. Investigate before disabling a check or extending a timeout.
-- Usually a few lines on the result, checks, limitations, and Git status are enough. Produce screenshots, videos, dumps, and detailed reports only when requested or required by the project.
-- Prevent recurring mistakes through interface design, types, tests, or lint rules where practical. If a lesson transfers to other projects, propose one general improvement to the owner.
+- Reproduce a bug and add a focused regression check when practical. Test observable behavior at the smallest level that can detect the failure. Cover the main path, a meaningful failure, and unaffected paths where the change is conditional. Use synthetic fixtures; keep real logic under test and control external dependencies and timing.
+- Run focused checks first, then the project's applicable required checks. A focused run is not a full suite, and a coverage threshold does not prove that the important behavior was tested. Check what a command will do before running it; a test command may install tooling or contact an external environment.
+- If a check fails unexpectedly, repeat the affected check on the same revision when safe. Report instability even if the retry passes. Investigate before disabling a check, lowering a gate, or extending a timeout.
+
+### Review and hand off
+
+- Before handoff, read the final diff against the goal and nearby conventions. Check unintended behavior, missing assertions, affected interfaces, and unrelated changes. Examine security and performance proportional to risk. Fix material findings and rerun affected checks; self-review is not independent approval.
+- In reviews, verify findings against the current change and its callers, group repeated instances of the same problem, and distinguish confirmed defects from suggestions and open questions.
+- Report the outcome, working-tree status when relevant, checks actually run and their environment, and anything blocked, skipped, or still pending. Keep local or mocked results, browser and live checks, CI, and human review distinct. Do not mark a checklist item complete without evidence for that item. Keep the report brief and produce extra artifacts only when requested or required.
+- Prevent recurring mistakes through interface design, types, tests, or lint rules where practical. Keep stronger local controls. If a lesson transfers to another project, propose a general rule with a cheap check and a useful exception.

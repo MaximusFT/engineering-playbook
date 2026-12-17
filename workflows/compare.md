@@ -7,6 +7,7 @@ Use this workflow when someone shares a playbook link and asks for a review, eve
 - Identify the application and the playbook separately. Use the supplied playbook URL or local path. If none was supplied, look for the project's recorded source. Flag any mismatch before proposing a publication target.
 - Identify the revisions inspected. Use the requested playbook revision or resolve its default branch once. If the project has a pinned copy, distinguish local edits from later upstream changes. Describe uncommitted project changes separately.
 - Read the project's applicable instructions, including nested rules, and the playbook README, core, and relevant modules. Infer applicability from actual entry points and responsibilities. A missing React section in a Python tool is expected.
+- For a workspace with several repositories, read shared rules first and then sample distinct project types. Treat alternate checkouts of the same repository as one source unless their differences matter. Confirm which rules are shared, which are enforced by project tooling, and which belong to one project.
 - If access is incomplete, name the missing source and limit conclusions to what you could inspect. A local snapshot can support a comparison with that version. It cannot establish what the latest upstream version contains.
 
 ## 2. Compare intent and evidence

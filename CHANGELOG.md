@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+Documented MCP-based task and design research, including linked work and design-system verification. Expanded delivery and review guidance for concise draft PRs, current-revision CI, optional automated first-pass review, authorized first-person updates, and actionable, deduplicated comments.
+
+Added cross-stack checks for changes to existing data boundaries, focused verification, and evidence-based self-review and handoff. Clarified contract and generated-artifact checks in services and user-flow verification in React.
+
+Added an optional delivery workflow for review, feedback, and publication checks. Adoption and update now explain how to preserve stronger local rules, reconcile edited baselines, pilot one repository, and roll back a pin.
+
+Existing pins, module names, and the bundle command and format are unchanged. No project must migrate or opt into a new module.
+
 Agents can select a workflow from everyday requests in any language. Existing projects can copy the updated “Playbook requests” line from the project snippet.
 
 Added a read-only comparison workflow for existing projects and a way to turn selected findings into GitLab merge requests or GitHub pull requests. Existing projects can use the workflow by URL without updating their local copy.

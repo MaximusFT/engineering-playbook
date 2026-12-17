@@ -8,6 +8,7 @@ Start from an upstream finding such as U1 in a [two-way review](compare.md) or a
 | --- | --- |
 | Compare or recommend | Read-only review in chat |
 | Draft a proposal in chat | English title, proposed wording, rationale, exception, and quick check |
+| Apply in a local playbook checkout | Reviewed local changes; commit only if authorized |
 | Open a draft MR or PR | One reviewed change in the specified playbook repository |
 
 Authorization for a playbook change does not authorize edits in the application. Keep private review notes, internal paths, and customer details out of the public proposal.

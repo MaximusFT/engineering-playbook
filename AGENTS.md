@@ -12,6 +12,7 @@ Use the user's own language and the current conversation to infer the goal. Choo
 | Review a project or compare practices | [Compare](workflows/compare.md) both ways in chat without edits. |
 | Use the playbook in a new or existing project | [Adopt](workflows/adopt.md) the applicable rules. |
 | Bring a connected project up to date | [Update](workflows/update.md) its local copy. Preview changes when asked to check for updates. |
+| Deliver or review a project change | Use the project's own instructions and the [delivery workflow](workflows/delivery.md) when useful. |
 | Teach the playbook a lesson from this project | [Contribute](workflows/contribute.md) the reusable idea. “Prepare an update” means draft English wording in chat. Edit the playbook when asked to apply it. Open a PR or MR only when requested. |
 
 If the target is still unclear, ask one short question before editing. Never update both repositories on the strength of a request about one.

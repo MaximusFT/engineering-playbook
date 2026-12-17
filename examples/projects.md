@@ -8,11 +8,19 @@ Include core + react + services. Apply react to `apps/web/src` and services to `
 
 When switching reports, the screen sometimes shows the previous report. Read core and React, delay response A, open B, receive B, then release A. Check that B stays visible. If the server stays unchanged, skip the queue guidance.
 
+When adding validation to a cached report list, pass a synthetic older record with its optional title omitted through the real parser and list renderer. Expect the existing fallback title and the other reports to remain visible. Use a fixture instead of a network response. This catches a parser that accidentally rejects the entire list, even if its isolated tests pass.
+
 ## Local Python transcription tool
 
 Include core + speech. Apply speech to `src/transcription` and its tests. Source recordings stay on the device. Use `python -m unittest discover -s tests` for focused checks if the project uses unittest.
 
 The final word appears twice. Supply two identical final events, fix transcript assembly, and verify a separate session. This requires no React code, model, network, or audio recording.
+
+When changing the reader for stored transcript settings, pass an older settings fixture through the reader and timestamp formatter. Check that an omitted optional field still selects the established default. The same compatibility rule applies without a browser or service.
+
+## Update and roll back
+
+The dashboard has a pinned core + react + services baseline and a stricter local browser gate. Preview a newer bundle with the same modules. If a local setup note was added directly to the baseline, move it to the dashboard's instructions when the update is approved. Verify the clean bundle matches its new SHA and that `pnpm check` and the browser gate remain in place. The transcription tool stays at its own pin. To roll back the dashboard, restore its previous bundle and pin without undoing unrelated project instructions.
 
 ## Decide whether a lesson transfers
 

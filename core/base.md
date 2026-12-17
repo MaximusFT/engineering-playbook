@@ -11,6 +11,7 @@
 ### Before changing code
 
 - Define the expected behavior and one observable success criterion. For a bug, identify the input and expected output. For a wording change, a diff review may suffice.
+- For tracked work, read the current task, acceptance criteria, discussion, and relevant linked work and specs at their source. Use approved connectors such as MCP when available; report missing evidence rather than inferring it from a title or summary.
 - Check the working tree and applicable workspace and repository instructions. Find the code that owns the behavior, its callers, and its tests. Verify remembered facts against current sources. Preserve other people's work.
 - Choose the smallest solution that meets the goal. Confirm changes to public contracts, permissions, paid operations, irreversible data changes, and external publication if the owner has yet to authorize them.
 - Scale planning to risk. A small, clear change needs a goal and a check, not a separate spec. For ambiguous or cross-repository work, establish the agreed behavior, affected boundaries, and verification plan before editing. If a material decision is blocked, continue independent work and name the decision you need.
@@ -40,5 +41,6 @@
 ### Review and hand off
 
 - Before handoff, read the final diff against the goal and nearby conventions. Check unintended behavior, missing assertions, affected interfaces, and unrelated changes. Examine security and performance proportional to risk. Fix material findings and rerun affected checks; self-review is not independent approval.
+- In reviews, verify findings against the current change and its callers, group repeated instances of the same problem, and distinguish confirmed defects from suggestions and open questions.
 - Report the outcome, working-tree status when relevant, checks actually run and their environment, and anything blocked, skipped, or still pending. Keep local or mocked results, browser and live checks, CI, and human review distinct. Do not mark a checklist item complete without evidence for that item. Keep the report brief and produce extra artifacts only when requested or required.
 - Prevent recurring mistakes through interface design, types, tests, or lint rules where practical. Keep stronger local controls. If a lesson transfers to another project, propose a general rule with a cheap check and a useful exception.

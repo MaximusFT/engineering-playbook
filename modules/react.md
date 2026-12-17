@@ -17,6 +17,7 @@
 ### Verify the user flow
 
 - Where applicable, distinguish loading, empty, error, and denied states from successful data. Verify recovery or retry and use the project's shared controls and design tokens rather than creating variants of established UI.
+- For design work, inspect the approved frame and the matching component and token in the project's design-system guide or Storybook. Use approved design or UI library connectors when available. Compare the rendered result at relevant viewport sizes and states, including typography, spacing, alignment, and interaction. State what could not be verified instead of guessing exact values from a screenshot.
 - Test pure transformations separately. In component tests, observe what the user sees or can do; cover whether special handling applies without repeating every transformation case. For changes that depend on layout, browser behavior, or multiple screens, use the project's browser check in an isolated test environment. Report when browser verification was not run.
 
 ### Quick check

@@ -10,6 +10,8 @@ When switching reports, the screen sometimes shows the previous report. Read cor
 
 When adding validation to a cached report list, pass a synthetic older record with its optional title omitted through the real parser and list renderer. Expect the existing fallback title and the other reports to remain visible. Use a fixture instead of a network response. This catches a parser that accidentally rejects the entire list, even if its isolated tests pass.
 
+For an empty-state change, read the ticket discussion, linked component rollout, and exact design frame. Compare the chosen shared component in Storybook and inspect the rendered page at narrow and wide widths. If the design connector can only supply an image, report that exact spacing was not verified. Link the ticket and rollout in the draft PR. If CI fails on a missing empty-state fixture, fix it and wait for checks on the new commit before requesting automated review. If the reviewer is queued, report it as requested, not completed.
+
 ## Local Python transcription tool
 
 Include core + speech. Apply speech to `src/transcription` and its tests. Source recordings stay on the device. Use `python -m unittest discover -s tests` for focused checks if the project uses unittest.

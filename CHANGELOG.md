@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+Documented MCP-based task and design research, including linked work and design-system verification. Expanded delivery and review guidance for concise draft PRs, current-revision CI, optional automated first-pass review, authorized first-person updates, and actionable, deduplicated comments.
+
 Added cross-stack checks for changes to existing data boundaries, focused verification, and evidence-based self-review and handoff. Clarified contract and generated-artifact checks in services and user-flow verification in React.
 
 Added an optional delivery workflow for review, feedback, and publication checks. Adoption and update now explain how to preserve stronger local rules, reconcile edited baselines, pilot one repository, and roll back a pin.

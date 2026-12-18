@@ -21,6 +21,8 @@ Add pointers to the README, not new copies of the contract or tracker. If the qu
 
 Use the [report retry spec](report-retry.md) and its [work allocation](report-retry-allocation.md) for coordinated UI, API and worker work. The shared record shows what can proceed independently of a blocked decision or dependency.
 
+The [documentation impact examples](documentation-impact.md) show when the same dashboard needs a spec update and when an internal refactor does not.
+
 When switching reports, the screen sometimes shows the previous report. Read core and React, delay response A, open B, receive B, then release A. Check that B stays visible. If the server stays unchanged, skip the queue guidance.
 
 When adding validation to a cached report list, pass a synthetic older record with its optional title omitted through the real parser and list renderer. Expect the existing fallback title and the other reports to remain visible. Use a fixture instead of a network response. This catches a parser that accidentally rejects the entire list, even if its isolated tests pass.

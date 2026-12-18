@@ -45,6 +45,7 @@
 ### Review and hand off
 
 - Before handoff, read the final diff against the goal and nearby conventions. Check unintended behavior, missing assertions, affected interfaces, and unrelated changes. Examine security and performance proportional to risk. Fix material findings and rerun affected checks; self-review is not independent approval.
+- Check whether the diff changes a documented fact or required check. Update affected authoritative material, record a specific blocker, or explain why no documentation changes are needed. Link checks do not verify behavior.
 - In reviews, verify findings against the current change and its callers, group repeated instances of the same problem, and distinguish confirmed defects from suggestions and open questions.
 - Report the outcome, working-tree status when relevant, checks actually run and their environment, and anything blocked, skipped, or still pending. Keep local or mocked results, browser and live checks, CI, and human review distinct. Do not mark a checklist item complete without evidence for that item. Keep the report brief and produce extra artifacts only when requested or required.
 - Prevent recurring mistakes through interface design, types, tests, or lint rules where practical. Keep stronger local controls. If a lesson transfers to another project, propose a general rule with a cheap check and a useful exception.

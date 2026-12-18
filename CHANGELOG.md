@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+Added a documentation impact check to delivery and review, with a local structural link checker and examples distinguishing accessible references from accurate behavior.
+
 Added a decision authority matrix and local override form. Worked examples separate routine work, existing approval, changed contracts and production execution.
 
 Added an optional parallel development workflow and a dashboard allocation example that shows shared-file ownership, blocked versus independent work, and integrated verification.

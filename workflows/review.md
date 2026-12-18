@@ -10,6 +10,8 @@ Use this workflow for a focused self-review or a review requested by another con
 
 ## Decide what to comment on
 
+Check [documentation impact](documentation-impact.md) against the diff. Trace changed claims to current behavior, contract definitions and applicable checks. A passing structural check proves that checked references resolve, not that the text is accurate.
+
 | What you found | What to do |
 | --- | --- |
 | A verified regression or violated requirement | Give the exact location, triggering case, and consequence. Mark it blocking if the impact warrants it. |

@@ -78,6 +78,7 @@ Choose modules by responsibility. TypeScript alone does not imply React. In a mo
 - [Decision authority](workflows/decision-authority.md) distinguishes approved implementation from authorized publication or execution and explains local overrides.
 - [Task context](workflows/task-context.md) explains how to read tickets, linked decisions, and designs through approved MCP connectors and verify UI against the design system and rendered result.
 - [Delivery](workflows/delivery.md) covers short draft PRs, CI, automated first-pass review, authorized task updates, and handoff. [Code review](workflows/review.md) explains how to check the current diff and write evidence-based feedback without noise. Use these workflows when useful, not as a required pipeline for every change.
+- [Documentation impact](workflows/documentation-impact.md) maps changes to the sources worth reviewing, with a local structural link check (`python3 -B tools/check_docs.py`).
 - [Contributions](workflows/contribute.md) and the [shared PR/MR template](.github/pull_request_template.md) help separate reusable lessons from project decisions. On GitLab, use the same text in the merge request description.
 - The optional [bundle tool](tools/bundle.py) uses Python 3.9+ and the standard library. Markdown alone is enough for manual adoption.
 - The [changelog](CHANGELOG.md) explains the impact of releases on existing projects.

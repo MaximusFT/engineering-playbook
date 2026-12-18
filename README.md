@@ -75,6 +75,7 @@ Choose modules by responsibility. TypeScript alone does not imply React. In a mo
 - [Project documentation](workflows/project-documentation.md) helps make existing sources and owners discoverable without moving documents or duplicating contracts.
 - [Specifications](workflows/specification.md) make substantial work resumable from approved decisions and acceptance evidence, without requiring a spec for small changes.
 - [Parallel development](workflows/parallel-development.md) assigns write areas, shared boundaries and integration ownership when work can proceed independently.
+- [Decision authority](workflows/decision-authority.md) distinguishes approved implementation from authorized publication or execution and explains local overrides.
 - [Task context](workflows/task-context.md) explains how to read tickets, linked decisions, and designs through approved MCP connectors and verify UI against the design system and rendered result.
 - [Delivery](workflows/delivery.md) covers short draft PRs, CI, automated first-pass review, authorized task updates, and handoff. [Code review](workflows/review.md) explains how to check the current diff and write evidence-based feedback without noise. Use these workflows when useful, not as a required pipeline for every change.
 - [Contributions](workflows/contribute.md) and the [shared PR/MR template](.github/pull_request_template.md) help separate reusable lessons from project decisions. On GitLab, use the same text in the merge request description.

@@ -1,0 +1,23 @@
+# Decide what needs approval
+
+Use the matrix as a default, not as a grant of authority. Follow explicit instructions and stronger workspace and repository controls. Check delegated scope and the approved revision before acting; an approved design does not authorize an external action. Do not ask again for a specific action already authorized within scope unless its assumptions, target or policy changed.
+
+| Category | Default action and conditions | Who decides | Acceptable prior evidence | Escalate when |
+| --- | --- | --- | --- | --- |
+| Routine fix | Correct confirmed unintended behavior within the assigned scope and keep compatibility. | Implementer within delegation | Assigned task plus existing spec, contract or regression evidence | Expected behavior is unclear or the fix crosses an agreed boundary. |
+| Tests | Add focused cases using safe fixtures and existing checks; keep gates intact. | Implementer; gate owner for policy changes | Task scope and existing test policy | Test requires protected data, a live service, or changing or skipping a gate. |
+| Internal refactor | Proceed if behavior, costs and public interfaces stay unchanged. | Implementer within delegation | Task delegation and documented compatibility assumptions | Rollout, ownership, performance budget or behavior changes materially. |
+| Dependencies | Reuse existing dependencies; add or upgrade only under local policy after checking justified need, compatibility and license. | Dependency or code owner unless explicitly delegated | Approved dependency/version range or policy covering this change | New trust boundary, incompatible upgrade, unapproved license or new cost. |
+| Public contracts | Preserve compatibility; implement only the exact approved change and consumer/rollout conditions. | Contract owner and required consumer owners | Approved spec revision or versioned contract decision naming affected consumers | A new break, affected consumer or rollout assumption appears. |
+| Architecture | Keep existing boundaries; propose significant ownership, storage or topology changes before implementing them. | Architecture or system owner | Accepted ADR or scoped design approval | A boundary, operating cost or failure assumption changes. |
+| Product behavior | Follow agreed acceptance criteria; do not infer new behavior from a recommendation. | Product or domain owner | Approved spec/ticket revision with criterion IDs | Behavior, exclusions or eligibility differs from the approved scope. |
+| Permissions | Keep existing permissions; use only approved access for the stated target and task. | Resource or security owner | Approved access policy or explicit scoped owner instruction | New role, broader scope, protected data or a different environment is needed. |
+| Paid actions | Do not incur a charge beyond approved scope and budget. | Budget owner | Explicit action, limit, account and time window or an applicable spending policy | Limit, vendor, frequency or financial risk changes. |
+| Publication | Keep work local unless the specified external action is authorized. A push, draft PR, comment, merge and release are separate unless the approval explicitly covers them. | Repository or communication owner | Explicit request or delegated policy naming action, target and scope | Account, destination, visibility, action or revision falls outside the grant. |
+| Irreversible migrations | Prepare and test the approved design safely; do not execute it on protected data without separate authority. | Data/system owner and authorized production operator | Design/rollback sign-off **and** explicit execution authorization covering environment, window and preconditions | Execution grant is missing, preconditions fail, or the rollback/recovery plan changes. |
+
+## Record and apply a local override
+
+Use the [local override form](../templates/decision-override.md) in existing project instructions, for example to require an extra security approval before any dependency change. Name the scope, decider, acceptable evidence and when the override ends. A project-local override cannot bypass a workspace control, turn silence into approval or grant access the approver does not own.
+
+If authority is missing or ambiguous, record the decision under the same stable ID as the [spec](specification.md). Give the owner the question, impact and affected criteria, options and trade-offs, and your recommendation. Record the answer and approved revision in the shared record, pause only affected work, and continue independent work. See [dashboard decisions](../examples/report-retry-authority.md).

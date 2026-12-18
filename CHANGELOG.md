@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+Added a decision authority matrix and local override form. Worked examples separate routine work, existing approval, changed contracts and production execution.
+
 Added an optional parallel development workflow and a dashboard allocation example that shows shared-file ownership, blocked versus independent work, and integrated verification.
 
 Added opt-in pinned update automation with read-only checks and previews, explicit local preparation and recovery, and an inactive GitHub Actions template for notifications or draft proposals. Existing projects remain manual.

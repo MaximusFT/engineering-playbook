@@ -8,3 +8,4 @@ A clear, small task needs a goal and a focused check. For ambiguity, high impact
 4. **Verified.** Run each applicable check on the implemented revision. Record command, result and evidence per criterion and identify pending or skipped checks. Do not mark the whole scope verified while accepted criteria are blocked or untested.
 
 See [report retry](../examples/report-retry.md) for an out-of-order decision and a partially invalidated approval.
+Use the [decision matrix](decision-authority.md) to identify the owner and evidence of authority for each decision ID.

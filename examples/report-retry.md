@@ -20,6 +20,8 @@ The log below records the order answers arrived; a recommendation is never an an
 
 On 2026-11-14, `r4` proposed returning the existing job even after it starts, contradicting the approved A2 and D2. Alex has not answered the reopened question: “May the API return that started job to its authorized owner, or keep the conflict to preserve client handling?” Keep the previous conflict in any landed code; do not implement or mark the changed A2 verified until Alex confirms and the consumer check is agreed. D1 and A1 still apply.
 
+The [decision examples](report-retry-authority.md) distinguish this approval from publication or production execution and show the separate migration follow-up.
+
 ## Acceptance and evidence
 
 | ID | Observable criterion | Check and expected result | Work state at r4 |

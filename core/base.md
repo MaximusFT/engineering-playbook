@@ -13,7 +13,7 @@
 - Define the expected behavior and one observable success criterion. For a bug, identify the input and expected output. For a wording change, a diff review may suffice.
 - For tracked work, read the current task, acceptance criteria, discussion, and relevant linked work and specs at their source. Use approved connectors such as MCP when available; report missing evidence rather than inferring it from a title or summary.
 - Check the working tree and applicable workspace and repository instructions. Find the code that owns the behavior, its callers, and its tests. Verify remembered facts against current sources. Preserve other people's work.
-- Choose the smallest solution that meets the goal. Confirm changes to public contracts, permissions, paid operations, irreversible data changes, and external publication if the owner has yet to authorize them.
+- Choose the smallest solution that meets the goal. Confirm material changes to public contracts, product behavior or architecture that lack approval. Design approval does not grant permission for external publication, permission changes, paid operations or irreversible execution. Do not ask again for approval already recorded within scope.
 - Scale planning to risk. A small, clear change needs a goal and a check, not a separate spec. For ambiguous or cross-repository work, establish the agreed behavior, affected boundaries, and verification plan before editing. If a material decision is blocked, continue independent work and name the decision you need.
 
 ### Organize the code

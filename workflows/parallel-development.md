@@ -9,3 +9,4 @@ Split work only when stable interfaces and non-overlapping write areas let worke
 5. Hand off each patch or branch with its tested revision, changed paths, criterion results, pending checks and risks. The integration owner checks the stated merge order, refreshes each affected worker's assumptions, and reruns shared contract and end-to-end checks on the combined revision. A mocked worker result does not verify a missing dependency.
 
 See the [dashboard work allocation](../examples/report-retry-allocation.md) for a simulated handoff.
+Use the [decision matrix](decision-authority.md) and existing spec IDs for escalations. A coordinator can reassign an edit, but cannot substitute for product, contract or external execution approval.

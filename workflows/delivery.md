@@ -13,6 +13,7 @@ Use this workflow for a change that needs review or a cross-repository handoff. 
 
 - Make small, testable changes. Start with the focused check, then run the applicable project gates. Use the final diff for a [self-review](review.md) of the implementation, tests, and scope. If a build or test depends on unavailable access or an unsafe environment, report what was not verified and continue safe checks.
 - Before a commit, check the repository's configured author and committer and review what is staged. Before a push or external write, also verify the authenticated account, host, target repository, and base branch as applicable. A Git author setting does not establish who is authenticated. Do not switch identities or publish without authority for that action.
+- Use the [decision matrix](decision-authority.md) for missing authority. Confirm the external action separately from design approval, reuse approval evidence already in scope, and record blockers under the existing decision IDs.
 
 ## Open a draft PR
 

@@ -19,6 +19,8 @@ Keep the existing README as the index. These are fictional consumer paths and re
 
 Add pointers to the README, not new copies of the contract or tracker. If the queue decision changes, preserve `ADR-004`, link it to its replacement and update `handbook/runtime.md` to show the current boundary.
 
+Use the [report retry spec](report-retry.md) for the coordinated UI, API and worker work. It records what can proceed independently of a blocked decision or dependency.
+
 When switching reports, the screen sometimes shows the previous report. Read core and React, delay response A, open B, receive B, then release A. Check that B stays visible. If the server stays unchanged, skip the queue guidance.
 
 When adding validation to a cached report list, pass a synthetic older record with its optional title omitted through the real parser and list renderer. Expect the existing fallback title and the other reports to remain visible. Use a fixture instead of a network response. This catches a parser that accidentally rejects the entire list, even if its isolated tests pass.

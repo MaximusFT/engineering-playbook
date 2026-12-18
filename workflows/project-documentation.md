@@ -10,6 +10,7 @@ Start at the existing README or documentation landing page. Point readers to the
 | [Roadmap](../templates/roadmap.md) | What is planned, by whom, and what blocks it? | Multiple milestones need coordination | Existing tracker or maintained planning record; review on sequencing, commitment or dependency changes. Plans are not current behavior. |
 | [ADR](../templates/adr.md) | Why was this significant trade-off chosen? | A decision is costly to reverse or likely to be revisited | The accepted decision record; revisit when assumptions fail or a replacement is proposed. |
 | [Contract reference](../templates/contract-reference.md) | Where is the exact interface and how is it verified? | There are consumers that need to find the authoritative definition | Link the schema, versioned definition or generated catalog; review when contract, consumers or verification change. Do not copy signatures or fields. |
+| [Feature spec](../templates/feature-spec.md) | What behavior is agreed and what proves it? | Work is ambiguous, high-impact or coordinated | The [spec or adequate ticket](specification.md) with approval evidence and criterion checks; review when behavior, dependencies or assumptions change. |
 
 ## Record a lasting decision
 

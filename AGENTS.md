@@ -12,6 +12,7 @@ Use the user's own language and the current conversation to infer the goal. Choo
 | Review a project or compare practices | [Compare](workflows/compare.md) both ways in chat without edits. |
 | Use the playbook in a new or existing project | [Adopt](workflows/adopt.md) the applicable rules. |
 | Organize project documents or record a lasting decision | Use the [documentation guide](workflows/project-documentation.md) and select only the needed forms. |
+| Clarify, approve or resume substantial planned work | Use [specification](workflows/specification.md); reuse the existing ticket when it is sufficient. |
 | Bring a connected project up to date | [Update](workflows/update.md) its local copy. Preview changes when asked to check for updates. |
 | Gather context for a tracked task or design | Read [task context](workflows/task-context.md), then follow the project's own instructions. |
 | Deliver a project change | Use the project's own instructions and the [delivery workflow](workflows/delivery.md) when useful. |

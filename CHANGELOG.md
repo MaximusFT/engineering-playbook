@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+Added a reusable feature spec and resumption workflow with stable decision and acceptance IDs, scoped approval evidence, and a worked example of a material edit after approval.
+
 Added a documentation guide and six optional forms for finding current behavior, architecture, plans, contracts and decision history. The example profiles reuse sources in place; small tools need no new documentation tree.
 
 Added a six-stage implementation brief for project documentation, specifications, update automation, parallel work, decision authority, and documentation checks. This brief introduces no new requirements for consuming projects.

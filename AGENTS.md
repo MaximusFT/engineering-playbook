@@ -13,6 +13,7 @@ Use the user's own language and the current conversation to infer the goal. Choo
 | Use the playbook in a new or existing project | [Adopt](workflows/adopt.md) the applicable rules. |
 | Organize project documents or record a lasting decision | Use the [documentation guide](workflows/project-documentation.md) and select only the needed forms. |
 | Clarify, approve or resume substantial planned work | Use [specification](workflows/specification.md); reuse the existing ticket when it is sufficient. |
+| Split implementation among workers | Use [parallel development](workflows/parallel-development.md) only when work can be isolated. |
 | Bring a connected project up to date | [Update](workflows/update.md) its local copy. Preview changes when asked to check for updates. |
 | Check automatically or propose updates on a schedule | Use [opt-in updates](workflows/automated-updates.md) only in the consuming repository. |
 | Gather context for a tracked task or design | Read [task context](workflows/task-context.md), then follow the project's own instructions. |

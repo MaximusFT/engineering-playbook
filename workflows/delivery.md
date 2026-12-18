@@ -7,6 +7,7 @@ Use this workflow for a change that needs review or a cross-repository handoff. 
 - Follow [task context](task-context.md) to read the tracked item, its discussion, linked tasks, documentation, and design when they apply. When scope changes, record the agreed behavior in the source of truth if authorized; otherwise flag the discrepancy at handoff.
 - Identify the repository that owns the behavior and any other repositories affected by a shared contract. Verify the branch, working tree, and applicable instructions before editing in each checkout. Keep independent changes separate; establish compatible rollout order when a release can happen on only one side.
 - For an ambiguous or risky change, record a brief plan with the acceptance outcome, risks, and checks before implementation. Use the existing issue or decision record when possible. A clear, small change does not need a standalone plan, a specialist agent, or a new file.
+- When independent workers are useful, agree on [write areas and integration ownership](parallel-development.md) in that same record.
 
 ## Prepare the review
 

@@ -19,7 +19,7 @@ Keep the existing README as the index. These are fictional consumer paths and re
 
 Add pointers to the README, not new copies of the contract or tracker. If the queue decision changes, preserve `ADR-004`, link it to its replacement and update `handbook/runtime.md` to show the current boundary.
 
-Use the [report retry spec](report-retry.md) for the coordinated UI, API and worker work. It records what can proceed independently of a blocked decision or dependency.
+Use the [report retry spec](report-retry.md) and its [work allocation](report-retry-allocation.md) for coordinated UI, API and worker work. The shared record shows what can proceed independently of a blocked decision or dependency.
 
 When switching reports, the screen sometimes shows the previous report. Read core and React, delay response A, open B, receive B, then release A. Check that B stays visible. If the server stays unchanged, skip the queue guidance.
 

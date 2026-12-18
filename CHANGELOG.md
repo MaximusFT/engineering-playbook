@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+Added a six-stage implementation brief for project documentation, specifications, update automation, parallel work, decision authority, and documentation checks. This brief introduces no new requirements for consuming projects.
+
 Documented MCP-based task and design research, including linked work and design-system verification. Expanded delivery and review guidance for concise draft PRs, current-revision CI, optional automated first-pass review, authorized first-person updates, and actionable, deduplicated comments.
 
 Added cross-stack checks for changes to existing data boundaries, focused verification, and evidence-based self-review and handoff. Clarified contract and generated-artifact checks in services and user-flow verification in React.

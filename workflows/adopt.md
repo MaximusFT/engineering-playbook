@@ -9,6 +9,8 @@
 
 For a workspace with separate repositories, start with one representative project. Preserve shared workspace instructions and give each adopting repository its own pin and applicable modules. Review the pilot before expanding; neither the workspace nor another project updates automatically.
 
+To improve documentation discoverability separately, use the [documentation guide](project-documentation.md). Link sources in place; adopting the baseline does not require a documentation reorganization.
+
 ## Assemble with Python
 
 Run the appropriate command from a clean playbook checkout. Replace the destination path as needed. On Windows, use `py -3` if necessary.

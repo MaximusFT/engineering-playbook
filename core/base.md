@@ -25,6 +25,10 @@
 - For asynchronous operations, decide when a result becomes stale, who stops the work, and what happens on retry. Leave a clear state on failure. Avoid empty error handlers.
 - Use comments to explain a constraint, a surprising decision, or when to remove a workaround. Remove comments that repeat the code. Justify new dependencies and follow the project's dependency policy.
 
+### Keep sources of truth discoverable
+
+- Point readers to the owners, current behavior, boundaries, contracts, rationale and checks that matter to the project. Reuse existing sources; separate current design, historical decisions, planned work and generated engineering rules. Do not require documents nobody needs to maintain.
+
 ### Preserve existing contracts
 
 - When changing a parser, validator, cache, migration, or other boundary for existing data, trace the producer or stored representation through the boundary to its real consumers. Inspect callers and representative fixtures; declared types alone may miss accepted runtime variants.

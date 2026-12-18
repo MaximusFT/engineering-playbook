@@ -71,10 +71,13 @@ Choose modules by responsibility. TypeScript alone does not imply React. In a mo
 
 - [AGENTS.md](AGENTS.md) governs changes to the playbook itself. Applications use the [project snippet](templates/project.md).
 - [Adoption](workflows/adopt.md) and [updates](workflows/update.md) are occasional tasks. During normal development, read the local copy.
+- [Project documentation](workflows/project-documentation.md) helps make existing sources and owners discoverable without moving documents or duplicating contracts.
 - [Task context](workflows/task-context.md) explains how to read tickets, linked decisions, and designs through approved MCP connectors and verify UI against the design system and rendered result.
 - [Delivery](workflows/delivery.md) covers short draft PRs, CI, automated first-pass review, authorized task updates, and handoff. [Code review](workflows/review.md) explains how to check the current diff and write evidence-based feedback without noise. Use these workflows when useful, not as a required pipeline for every change.
 - [Contributions](workflows/contribute.md) and the [shared PR/MR template](.github/pull_request_template.md) help separate reusable lessons from project decisions. On GitLab, use the same text in the merge request description.
 - The optional [bundle tool](tools/bundle.py) uses Python 3.9+ and the standard library. Markdown alone is enough for manual adoption.
 - The [changelog](CHANGELOG.md) explains the impact of releases on existing projects.
+
+The generated baseline contains only core and the selected modules. Local instructions, project documents, and the baseline remain available offline if stored locally. The workflows, templates, tools, and examples are optional upstream material: open the recorded source at the reviewed full SHA, or use a local checkout of that SHA. A project can review a newer procedure separately without changing its baseline pin. The implementation brief is not part of any application bundle.
 
 Share the repository link once. Review updates when you next work on an affected area.

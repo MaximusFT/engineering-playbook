@@ -11,6 +11,8 @@ For a workspace with separate repositories, start with one representative projec
 
 To improve documentation discoverability separately, use the [documentation guide](project-documentation.md). Link sources in place; adopting the baseline does not require a documentation reorganization.
 
+Adoption is manual by default. To migrate the source line to a manifest or schedule checks, follow the separate [opt-in procedure](automated-updates.md).
+
 ## Assemble with Python
 
 Run the appropriate command from a clean playbook checkout. Replace the destination path as needed. On Windows, use `py -3` if necessary.

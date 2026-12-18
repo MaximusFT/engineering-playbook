@@ -1,6 +1,7 @@
 ## Engineering standard
 
 - Source — <repository URL>, version <version>, commit <full SHA>.
+- Updates (optional) — Manual by default. To opt in, follow `workflows/automated-updates.md` at a reviewed SHA and replace the Source line with a link to the authoritative `playbook-update.json`; do not keep two pins.
 - Language — Write all project files, instructions, descriptions, code, comments, commits, issues, and PRs in English. Use each person's preferred language in chat. Record decisions in English. Follow the language policy in the local copy.
 - Rules — Read the core and the sections relevant to the affected paths in the [local copy](docs/engineering/baseline.md). Consult the upstream repository for adoption, comparisons, updates, or contributions.
 - Playbook requests — Resolve “my playbook” using the source above. Read its root `AGENTS.md` section “Understand the request” and choose the workflow from context in any language. Reuse the lesson just discussed. Do not ask for a path or a repeated explanation. Reviews and drafts stay in chat. Distinguish updating this project from changing the shared standard. Publish only on explicit request.

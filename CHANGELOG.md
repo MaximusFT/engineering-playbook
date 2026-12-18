@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+Added opt-in pinned update automation with read-only checks and previews, explicit local preparation and recovery, and an inactive GitHub Actions template for notifications or draft proposals. Existing projects remain manual.
+
 Added a reusable feature spec and resumption workflow with stable decision and acceptance IDs, scoped approval evidence, and a worked example of a material edit after approval.
 
 Added a documentation guide and six optional forms for finding current behavior, architecture, plans, contracts and decision history. The example profiles reuse sources in place; small tools need no new documentation tree.

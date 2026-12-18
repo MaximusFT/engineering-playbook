@@ -1,5 +1,7 @@
 # Update one application
 
+This manual procedure applies to all projects. For projects that explicitly opt in, the [automated procedure](automated-updates.md) checks the same pinned baseline without granting permission to remove local controls or merge a proposal.
+
 ## Prompt for the agent
 
 ```text

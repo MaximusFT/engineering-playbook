@@ -71,6 +71,7 @@ Choose modules by responsibility. TypeScript alone does not imply React. In a mo
 
 - [AGENTS.md](AGENTS.md) governs changes to the playbook itself. Applications use the [project snippet](templates/project.md).
 - [Adoption](workflows/adopt.md) and [updates](workflows/update.md) are occasional tasks. During normal development, read the local copy.
+- [Opt-in updates](workflows/automated-updates.md) check pinned rules locally or prepare a draft through an inactive consumer workflow template.
 - [Project documentation](workflows/project-documentation.md) helps make existing sources and owners discoverable without moving documents or duplicating contracts.
 - [Specifications](workflows/specification.md) make substantial work resumable from approved decisions and acceptance evidence, without requiring a spec for small changes.
 - [Task context](workflows/task-context.md) explains how to read tickets, linked decisions, and designs through approved MCP connectors and verify UI against the design system and rendered result.

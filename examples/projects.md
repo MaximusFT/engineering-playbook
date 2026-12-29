@@ -20,6 +20,8 @@ The final word appears twice. Supply two identical final events, fix transcript 
 
 When changing the reader for stored transcript settings, pass an older settings fixture through the reader and timestamp formatter. Check that an omitted optional field still selects the established default. The same compatibility rule applies without a browser or service.
 
+If a test run prints thousands of transcript events, inspect the exit status and test summary first. For a failed repetition test, check the segment IDs in the failure trace. Expand to the full event sequence if the trace omits the IDs.
+
 ## Update and roll back
 
 The dashboard has a pinned core + react + services baseline and a stricter local browser gate. Preview a newer bundle with the same modules. If a local setup note was added directly to the baseline, move it to the dashboard's instructions when the update is approved. Verify the clean bundle matches its new SHA and that `pnpm check` and the browser gate remain in place. The transcription tool stays at its own pin. To roll back the dashboard, restore its previous bundle and pin without undoing unrelated project instructions.

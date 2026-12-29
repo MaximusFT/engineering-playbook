@@ -16,6 +16,12 @@
 - Choose the smallest solution that meets the goal. Confirm changes to public contracts, permissions, paid operations, irreversible data changes, and external publication if the owner has yet to authorize them.
 - Scale planning to risk. A small, clear change needs a goal and a check, not a separate spec. For ambiguous or cross-repository work, establish the agreed behavior, affected boundaries, and verification plan before editing. If a material decision is blocked, continue independent work and name the decision you need.
 
+### Use context efficiently
+
+- Match tool output to the question. For example, use `rg -l` for matching file paths or `rg -c` for counts of matching lines per file. Scope external queries to relevant resources and fields.
+- Start with relevant sections of large files. Reuse unchanged material already in context. Recheck sources that may have changed and expand the search when dependencies, contracts, or side effects are unclear.
+- Filter large logs and reports locally before bringing them into context. Check the original command's exit status and summary, inspect relevant diagnostics, and keep the full output available for investigation. Run all required checks even when only a summary is needed.
+
 ### Organize the code
 
 - Keep code that changes together close together. Give each function one clear responsibility. Name it after the action or result. Make parameters, units, and optional values clear at the interface.

@@ -226,7 +226,26 @@ class UpdateTest(unittest.TestCase):
         outside.write_bytes(self.baseline.read_bytes())
         self.configure()
         self.baseline.unlink()
-        self.baseline.symlink_to(outside)
+        try:
+            self.baseline.symlink_to(outside)
+        except OSError as error:
+            if getattr(error, "winerror", None) != 1314:
+                raise
+            # Windows can restrict symlink creation. Exercise the guard and
+            # verify a real directory escape through an unprivileged junction.
+            with patch.object(Path, "is_symlink", return_value=True):
+                with self.assertRaisesRegex(update.Conflict, "Symlinks"):
+                    update.safe_path(self.project, "docs/baseline.md")
+            junction = self.project / "linked"
+            subprocess.run(["cmd.exe", "/d", "/c", "mklink", "/J", str(junction),
+                            str(self.work)], check=True, capture_output=True)
+            try:
+                self.configure(baseline="linked/outside.md")
+                self.assertIn("outside the checkout", self.cli("prepare", 20)["message"])
+                self.assertTrue(outside.exists())
+            finally:
+                junction.rmdir()
+            return
         self.assertIn("Symlinks", self.cli("prepare", 20)["message"])
         self.assertTrue(outside.exists())
 

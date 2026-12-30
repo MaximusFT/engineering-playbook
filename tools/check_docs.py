@@ -118,7 +118,7 @@ def check(root):
             for number, content, marker in lines(source):
                 targets = list(destinations(content))
                 if marker and (origin.parts[0] != "templates" or targets.count(marker) != 1):
-                    errors.append(f"{origin}:{number}: invalid consumer-path exemption: {marker}")
+                    errors.append(f"{origin.as_posix()}:{number}: invalid consumer-path exemption: {marker}")
                     marker = None
                 for target in targets:
                     if target == marker:
@@ -126,7 +126,7 @@ def check(root):
                     count += 1
                     issue = problem(root, source, target)
                     if issue:
-                        errors.append(f"{origin}:{number}: {issue}: {target}")
+                        errors.append(f"{origin.as_posix()}:{number}: {issue}: {target}")
     return documents, count, errors
 
 

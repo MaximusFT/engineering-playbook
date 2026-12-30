@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "source": "https://github.com/MaximusFT/engineering-playbook",
+  "pin": "b6f87a9278ded1fee3d88a60b03e5e32e7c76214",
+  "version": "0.1.0",
+  "modules": ["react", "services"],
+  "baseline": "docs/engineering/baseline.md",
+  "mode": "disabled",
+  "target_policy": "stable-tag",
+  "instructions": ["AGENTS.md"]
+}

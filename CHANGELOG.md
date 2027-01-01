@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+Recorded a [supervised autonomous development plan](tasks/autonomous-engineering.md) for review. Existing project rules remain unchanged.
+
 Added a documentation impact check to delivery and review, with a local structural link checker and examples distinguishing accessible references from accurate behavior. The checker reports paths with forward slashes on all platforms.
 
 Added a decision authority matrix and local override form. Worked examples separate routine work, existing approval, changed contracts and production execution.
